@@ -1,5 +1,11 @@
 # MLB Breakout Hitter Predictor
 
+## Live Application
+
+[Launch the 2027 MLB Breakout Hitter Predictor](https://mlb-breakout-hitter-predictor-rit7s8ccka4h6p4afca4ka.streamlit.app/)
+
+Explore player predictions, breakout rankings, model performance, feature importance, and age-based analysis through the interactive dashboard.
+
 ## Project Overview
 
 The MLB Breakout Hitter Predictor is an independent baseball analytics and machine learning project designed to identify potential breakout hitters for the 2027 Major League Baseball season.
