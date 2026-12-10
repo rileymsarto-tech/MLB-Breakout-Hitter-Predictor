@@ -1,0 +1,7 @@
+metric,validation,testing
+Accuracy,0.7532,0.7254
+Precision,0.26,0.2577
+Recall,0.6393,0.6364
+F1,0.3697,0.3668
+ROC_AUC,0.7554,0.7653
+PR_AUC,0.2958,0.3864

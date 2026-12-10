@@ -1,0 +1,17 @@
+{
+    "project_name": "MLB Breakout Hitter Predictor",
+    "version": "1.0",
+    "model_name": "Optimized Random Forest",
+    "prediction_season": 2027,
+    "input_season": 2026,
+    "total_features": 98,
+    "classification_threshold": 0.49,
+    "total_players": 361,
+    "predicted_breakouts": 125,
+    "predicted_non_breakouts": 236,
+    "average_breakout_score": 0.4210557958681687,
+    "highest_breakout_score": 0.923155404546642,
+    "validation_period": "2023-2024",
+    "testing_period": "2025-2026",
+    "score_description": "Model-generated breakout score, not a caluclated probability"
+}
